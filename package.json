@@ -9,7 +9,7 @@
     "@testing-library/user-event": "^7.2.1",
     "animate.css": "^4.1.0",
     "axios": "^1.14.0",
-    "chart.js": "^2.9.3",
+    "chart.js": "^2.9.4",
     "ol": "^6.4.3",
     "ol-mapbox-style": "^6.1.2",
     "prop-types": "^15.7.2",
